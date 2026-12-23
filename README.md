@@ -81,6 +81,8 @@ star, README and commit.
 
 Next: [Part 3 of DuckExplains](https://shrek696.github.io/DuckExplains-3/)
 
+Then: [Part 4 of DuckExplains](https://shrek696.github.io/DuckExplains-4/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
