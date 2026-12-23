@@ -83,6 +83,8 @@ Next: [Part 3 of DuckExplains](https://shrek696.github.io/DuckExplains-3/)
 
 Then: [Part 4 of DuckExplains](https://shrek696.github.io/DuckExplains-4/)
 
+Then: [Part 5 of DuckExplains](https://shrek696.github.io/DuckExplains-5/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
