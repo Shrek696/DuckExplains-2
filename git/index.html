@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the box, the computer and the cloud
+  3. Home button   the way back to the start page
+  4. Card 1        Git and GitHub are not the same!
+  5. Card 2        Git lives on your computer
+  6. Card 3        GitHub lives online
+  7. Card 4        Who does what?
+  8. Card 5        No internet. Can Git save?
+  9. Card 6        Git saves. GitHub shares.
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "Who does what?" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Git or GitHub? Tap two ducks and find out in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>Git or GitHub?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+      <g class="duck-hat">
+        <path d="M112 38L140 -20L170 34C152 26 130 28 112 38Z" fill="#ff3d7f"/>
+        <path d="M124 14L158 12M132 -4L149 -4" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="140" cy="-19" r="8" fill="#fff"/>
+      </g>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+    <symbol id="readme" viewBox="0 0 100 100">
+      <path d="M26 4H62L84 26V88Q84 96 76 96H26Q18 96 18 88V12Q18 4 26 4Z" fill="#fff"/>
+      <path d="M62 4L84 26H68Q62 26 62 20Z" fill="#b9bcc4"/>
+      <path d="M31 40H60" stroke="#3fd8ff" stroke-width="10" stroke-linecap="round"/>
+      <path d="M30 58H71M30 70H71M30 82H54" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="computer" viewBox="0 0 100 100">
+      <rect x="4" y="8" width="92" height="66" rx="9" fill="#fff"/>
+      <rect x="11" y="15" width="78" height="52" rx="3" fill="#24262d"/>
+      <path d="M41 74H59L64 90H36Z" fill="#b9bcc4"/>
+      <path d="M28 92H72" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="cloud" viewBox="0 0 100 100">
+      <path d="M26 82C12 82 3 73 3 61C3 50 12 43 23 44C23 29 35 18 50 18C64 18 74 27 76 39C89 38 97 48 97 60C97 73 88 82 74 82Z" fill="#fff"/>
+      <path d="M5 68C24 78 76 78 95 68C92 77 84 82 74 82H26C15 82 8 77 5 68Z" fill="#000" opacity=".13"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: Git or GitHub?">
+
+  <section id="card-1">
+    <h1><span translate="no">Git</span> and <span translate="no">GitHub</span> are not the same!</h1>
+    <button id="arguing-ducks" class="picture-button" aria-label="Tap the two ducks">
+      <svg class="scene" viewBox="0 0 400 290" aria-hidden="true">
+        <g class="arguer"><use href="#duck" x="0" y="56" width="190" height="187"/></g>
+        <g transform="translate(400 0) scale(-1 1)"><g class="arguer"><use href="#duck" x="0" y="56" width="190" height="187"/></g></g>
+        <path class="angry-marks" d="M168 70L150 34M200 62V20M232 70L250 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+        <text class="duck-name" x="90" y="282" translate="no">Git</text>
+        <text class="duck-name" x="310" y="282" translate="no">GitHub</text>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap them</p>
+  </section>
+
+  <section id="card-2">
+    <h2><span translate="no">Git</span> lives on your computer</h2>
+    <button id="computer-button" class="picture-button" aria-label="Tap the computer">
+      <svg class="scene" viewBox="0 0 400 380" aria-hidden="true">
+        <use href="#computer" x="0" y="0" width="400" height="400"/>
+        <g class="screen-duck"><use href="#duck" x="112" y="82" width="176" height="173"/></g>
+        <g class="dropping"><use href="#readme" x="262" y="150" width="130" height="130"/><circle cx="370" cy="262" r="30" fill="#4fdc6b"/><path d="M356 263L366 273L386 252" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap the computer</p>
+  </section>
+
+  <section id="card-3">
+    <h2><span translate="no">GitHub</span> lives online</h2>
+    <button id="cloud-button" class="picture-button" aria-label="Tap the cloud">
+      <svg class="scene" viewBox="0 0 400 380" aria-hidden="true">
+        <use href="#cloud" x="0" y="-60" width="400" height="400"/>
+        <g class="going-up"><use href="#duck" x="130" y="80" width="150" height="148"/></g>
+        <g class="friend"><use href="#duck" x="10" y="262" width="120" height="118"/></g>
+        <g class="friend"><g transform="translate(400 0) scale(-1 1)"><use href="#duck" x="10" y="262" width="120" height="118"/></g></g>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap the cloud</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Who does what?</h2>
+    <svg class="scene" viewBox="0 0 400 390" aria-hidden="true">
+      <g class="online">
+        <use href="#cloud" x="90" y="-46" width="220" height="220"/>
+        <g class="cloud-duck"><use href="#duck" x="156" y="26" width="90" height="88"/></g>
+      </g>
+      <g class="visitor paint-pink"><use href="#duck" x="4" y="60" width="100" height="98"/></g>
+      <g transform="translate(400 0) scale(-1 1)"><g class="visitor paint-green"><use href="#duck" x="4" y="60" width="100" height="98"/></g></g>
+      <g class="local">
+        <use href="#computer" x="80" y="150" width="240" height="240"/>
+        <g><use href="#duck" x="147" y="196" width="106" height="104"/></g>
+        <g class="saved-check"><circle cx="300" cy="180" r="34" fill="#4fdc6b"/><path d="M284 181L296 193L318 170" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </g>
+    </svg>
+    <div class="switch">
+      <button data-tool="git" aria-pressed="false" translate="no">Git</button>
+      <button data-tool="github" aria-pressed="false" translate="no">GitHub</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5">
+    <h2>No internet. Can <span translate="no">Git</span> save?</h2>
+    <svg class="scene" viewBox="0 0 400 376" aria-hidden="true">
+      <g opacity=".45"><use href="#cloud" x="130" y="-28" width="140" height="140"/></g>
+      <path d="M160 6L240 82M240 6L160 82" stroke="#ff4438" stroke-width="14" stroke-linecap="round"/>
+      <use href="#computer" x="60" y="100" width="280" height="280"/>
+      <text class="screen-mark" x="200" y="242">?</text>
+      <g class="screen-answer"><use href="#duck" x="138" y="148" width="124" height="122"/><circle cx="318" cy="132" r="34" fill="#4fdc6b"/><path d="M302 133L314 145L336 122" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="yes-answer">Yes</button>
+      <button id="no-answer">No</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in its box">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <text class="box-word" x="203" y="325" translate="no">Git</text>
+    </svg>
+    <h2><span translate="no">Git</span> saves. <span translate="no">GitHub</span> shares.</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../download/index.html"><span>Next: Where’s the download button?</span></a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>This page is not made by <span translate="no">GitHub</span>.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
