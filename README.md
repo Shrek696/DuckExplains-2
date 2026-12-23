@@ -79,6 +79,8 @@ In any modern browser. Nothing to download.
 [DuckExplains](https://shrek696.github.io/DuckExplains/) explains repo, fork,
 star, README and commit.
 
+Next: [Part 3 of DuckExplains](https://shrek696.github.io/DuckExplains-3/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
