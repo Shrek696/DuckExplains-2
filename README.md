@@ -89,6 +89,8 @@ Then: [Part 6 of DuckExplains](https://shrek696.github.io/DuckExplains-6/)
 
 Then: [Part 7 of DuckExplains](https://shrek696.github.io/DuckExplains-7/)
 
+Then: [Part 8 of DuckExplains](https://shrek696.github.io/DuckExplains-8/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
