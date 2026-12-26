@@ -111,6 +111,8 @@ Then: [Part 17 of DuckExplains](https://shrek696.github.io/DuckExplains-17/)
 
 Then: [Part 18 of DuckExplains](https://shrek696.github.io/DuckExplains-18/)
 
+Then: [Part 19 of DuckExplains](https://shrek696.github.io/DuckExplains-19/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
