@@ -113,6 +113,8 @@ Then: [Part 18 of DuckExplains](https://shrek696.github.io/DuckExplains-18/)
 
 Then: [Part 19 of DuckExplains](https://shrek696.github.io/DuckExplains-19/)
 
+Then: [Part 20 of DuckExplains](https://shrek696.github.io/DuckExplains-20/)
+
 Then: [Part 21 of DuckExplains](https://shrek696.github.io/DuckExplains-21/)
 
 Then: [Part 22 of DuckExplains](https://shrek696.github.io/DuckExplains-22/)
