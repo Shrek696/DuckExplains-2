@@ -132,6 +132,8 @@ Then: [Part 27 of DuckExplains](https://shrek696.github.io/DuckExplains-27/)
 Then: [Part 28 — Advanced IT Reading Challenge](https://shrek696.github.io/DuckExplains-28/)
 Then: [Part 29 — Ultimate IT Final Exam](https://shrek696.github.io/DuckExplains-29/)
 
+Then: [Part 30 — Final Explainer Lesson: Cybersecurity](https://shrek696.github.io/DuckExplains-30/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
